@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eksplorasi Potensi Ekonomi Lingkungan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud" class="hidden">
+  <div class="hrow">
+    <button class="ic" id="bExit" aria-label="Keluar dari game">🚪</button>
+    <b id="hLv"></b>
+    <span class="sc">⭐ <b id="hSc">0</b></span>
+    <button class="ic" id="bMute" aria-label="Suara">🔊</button>
+  </div>
+  <div class="bar"><i id="hBar"></i></div>
+</header>
+
+<main>
+  <section id="landing" class="screen on">
+    <div class="float" aria-hidden="true"><span>🌴</span><span>⛰️</span><span>🌾</span><span>🐟</span><span>🌳</span></div>
+    <div class="card hero">
+      <div class="logo">🧭</div>
+      <p class="tag">IPS Kelas 7 • SMPN 1 Kepung</p>
+      <h1>EKSPLORASI POTENSI EKONOMI LINGKUNGAN</h1>
+      <p class="sub">Kenali lingkunganmu, temukan potensinya, dan bangun masa depan ekonomi!</p>
+      <label>Nama lengkap<input id="iName" maxlength="40" placeholder="Tulis nama lengkapmu" autocomplete="name"></label>
+      <label>Kelas<select id="iCls"><option value="">Pilih kelas</option></select></label>
+      <p id="err" class="err" role="alert"></p>
+      <button class="btn big" id="bStart">MULAI PETUALANGAN 🚀</button>
+      <p class="mini">4 level • 30+ soal acak • bisa dimainkan tanpa internet</p>
+    </div>
+  </section>
+  <section id="game" class="screen"></section>
+  <section id="result" class="screen"></section>
+</main>
+
+<div id="trans" class="trans hidden"></div>
+<div id="fx"></div>
+<div id="modal" class="modal hidden"><div class="card mbox" id="mbox"></div></div>
+<script src="script.js"></script>
+</body>
+</html>
